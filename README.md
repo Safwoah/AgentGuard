@@ -267,4 +267,4 @@ results/
 
 ## License
 
-Add a license of your choice before publishing (for example, MIT).
+MIT. See [LICENSE](LICENSE).
